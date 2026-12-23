@@ -1,0 +1,12 @@
+# Day 04 – High Availability & Load Balancing
+
+**Date:** 23 December 2026
+
+### Topics Covered
+- High Availability and Scalability
+- Elastic Load Balancing (ELB)
+- Application Load Balancer (ALB)
+- Network Load Balancer (NLB)
+
+### Key Takeaway
+Understood load balancing concepts and how ALB and NLB distribute traffic to improve application availability and scalability.
