@@ -1,0 +1,11 @@
+# Day 05 – AWS Networking, Auto Scaling & Databases
+
+**Date:** 24 December 2026
+
+### Topics Covered
+- Gateway Load Balancer (GWLB)
+- Auto Scaling Groups (ASG)
+- Amazon RDS – Basics
+
+### Key Takeaway
+Understood GWLB, automatic EC2 scaling through ASG, and covered relational databases using Amazon RDS.
