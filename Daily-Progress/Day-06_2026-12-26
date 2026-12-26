@@ -1,0 +1,12 @@
+# Day 06 – AWS Database Services
+
+**Date:** 26 December 2026
+
+### Topics Covered
+- RDS Read Replicas
+- RDS Multi-AZ
+- Amazon RDS Custom
+- Amazon Aurora
+
+### Key Takeaway
+Understood database read scalability, high availability, custom database management and Amazon Aurora fundamentals.
