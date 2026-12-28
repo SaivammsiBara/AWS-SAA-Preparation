@@ -1,0 +1,12 @@
+# Day 07 – AWS Database Security & Caching
+
+**Date:** 28 December 2026
+
+### Topics Covered
+- RDS Security
+- Amazon RDS Proxy
+- Amazon ElastiCache
+- ElastiCache for Solutions Architects
+
+### Key Takeaway
+Understood database security, connection pooling with RDS Proxy, and caching concepts using Amazon ElastiCache.
