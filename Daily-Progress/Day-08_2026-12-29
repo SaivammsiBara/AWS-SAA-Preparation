@@ -1,0 +1,14 @@
+# Day 08 – Amazon Route 53 & DNS
+
+**Date:** 29 December 2026
+
+### Topics Covered
+- DNS Fundamentals
+- Amazon Route 53
+- Route 53 with EC2 Setup
+- DNS TTL (Time to Live)
+- CNAME Records
+- Alias Records
+
+### Key Takeaway
+Understood DNS resolution, Route 53 routing basics, TTL, and the differences between CNAME and Alias records.
