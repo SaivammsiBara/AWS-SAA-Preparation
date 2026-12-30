@@ -1,0 +1,13 @@
+# Day 09 – Route 53 Routing Policies
+
+**Date:** 30 December 2026
+
+### Topics Covered
+- Simple Routing Policy
+- Weighted Routing Policy
+- Latency-Based Routing
+- Route 53 Health Checks
+- Failover Routing Policy
+
+### Key Takeaway
+Understood different Route 53 routing policies and how health checks support DNS-based failover and high availability.
