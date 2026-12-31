@@ -1,0 +1,18 @@
+# Day 10 – Route 53 Advanced Routing & Architecture
+
+**Date:** 31 December 2026
+
+### Topics Covered
+- Geolocation Routing
+- Geoproximity Routing
+- IP-Based Routing
+- Multi-Value Answer Routing
+- Third-Party Domains with Route 53
+
+## Solutions Architecture Overview
+- What'sTheTime.com Architecture
+- MyClothes.com Architecture
+- MyWordPress.com Architecture
+
+### Key Takeaway
+Explored advanced Route 53 routing policies, domain integration and real-world AWS architecture use cases.
