@@ -1,0 +1,13 @@
+# Day 11 – Amazon S3
+
+**Date:** 01 January 2027
+
+### Topics Covered
+- Amazon S3 Overview
+- S3 Security and Bucket Policies
+- S3 Static Website Hosting
+- S3 Versioning
+- S3 Replication
+
+### Key Takeaway
+Understood S3 storage fundamentals, access control, version management, static website hosting and cross-bucket replication.
